@@ -1,0 +1,21 @@
+# Compilación
+bin/
+obj/
+out/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Paquetes
+*.nupkg
+packages/
+
+# Otros
+*.log
+.DS_Store
+
+.fake
